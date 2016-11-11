@@ -1,7 +1,6 @@
-# Introduction
 ## About
 Friendly Plans is an application supporting autism treatment. It provides digital version of activity schedules used in therapy. It contains two related apps: displayer and manager. The user follow instructions from displayer, which are prepared in manager by the therapist. Every instruction has its image, sound, timer and assigned steps. The application met positive impression and it is used with success in cooperating institutions.
-###License
+##License
 The application is develop as an Open Source project and everybody should feel welcome to join the team. There is an opportunity that it could make other people's life easier, so Friendly Plans are going to be free to use, download and develop for everybody forever. The license is GPL 3.0.
 ## Related links
 * [More about treatment (ENG)](http://www.pcdi.org/resources/videos.html)
