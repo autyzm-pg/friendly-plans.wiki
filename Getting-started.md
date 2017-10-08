@@ -13,11 +13,11 @@ If you feel the lack of knowledge over technologies use in the project, please t
 4. Open existing project and point on folder Friendly-plans<br>
 ![step4](https://i.imgur.com/b5xKOpE.png)<p>
 5. Update if requires<br>
-![step5](https://i.imgsafe.org/1491589924.png)<p>
+![step5](https://i.imgur.com/SvUCHQj.png)<p>
 6. Add root if requires<br>
-![step6](https://i.imgsafe.org/14aad0345a.png)<p>
+![step6](https://i.imgur.com/GJtHwif.png)<p>
 7. Expand project structure and run application<br>
-![step7](https://i.imgsafe.org/14c2bb6aac.png)<p>
+![step7](https://i.imgur.com/ICmizqG.png)<p>
 Done.
 <p>
 If you have found any useful links during the work on the project, do not hasitate to add them here. The list is going to be improved with the issue: [#57](https://github.com/autyzm-pg/friendly-plans/issues/57)
