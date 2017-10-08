@@ -5,7 +5,7 @@ If you feel the lack of knowledge over technologies use in the project, please t
 
 ## How to clone and run the project
 1. Use Android Studio or your favorite tool to clone the project<br>
-![step 1](https://i.imgsafe.org/1477ae083c.png)<p>
+![step 1](https://drive.google.com/file/d/0ByyGJIVfbJVFRUZZcXM1cWdjc0k/view?usp=sharing)<p>
 2. Choose our repo and your local folder<br>
 ![step2](https://i.imgsafe.org/147e94bf68.png)<p>
 3. Click NO. You will create project later<br>
