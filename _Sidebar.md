@@ -4,3 +4,4 @@
 * [Code style guidelines](https://github.com/autyzm-pg/friendly-plans/wiki/Code-style-guidelines)
 * [Install Google Style to your project](https://github.com/autyzm-pg/friendly-plans/wiki/How-to-install-the-Google-Style-Guide-settings-in-Android-Studio)
 * [UI mock](https://app.moqups.com/mal.solecka@gmail.com/ZTH8139I/view/page/a2bceb6a9)
+* [Product requirements](https://github.com/autyzm-pg/friendly-plans/wiki/Product-requirements)
