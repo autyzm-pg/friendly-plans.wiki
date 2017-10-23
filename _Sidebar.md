@@ -3,6 +3,6 @@
 * [Repository usage tips](https://github.com/autyzm-pg/friendly-plans/wiki/Repository-usage-tips)
 * [Code style guidelines](https://github.com/autyzm-pg/friendly-plans/wiki/Code-style-guidelines)
 * [Install Google Style to your project](https://github.com/autyzm-pg/friendly-plans/wiki/How-to-install-the-Google-Style-Guide-settings-in-Android-Studio)
-* [UI mock](https://app.moqups.com/mal.solecka@gmail.com/ZTH8139I/view/page/a2bceb6a9)
+* [UI mock](https://app.moqups.com/mikolevy2/tGR3mQdS/view/page/aa26d9cf5)
 * [Product requirements](https://github.com/autyzm-pg/friendly-plans/wiki/Product-requirements)
 * [Database description](https://github.com/autyzm-pg/friendly-plans/wiki/Database)
