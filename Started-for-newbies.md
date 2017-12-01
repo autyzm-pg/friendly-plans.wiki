@@ -2,14 +2,14 @@
 
 First of all, we would like to welcome you to our project! We really appreciate your interest and hope you will stay with us longer. 🍰 🎆 
 
-If you like the idea of the project, you are welcome to give a star, flow on [fb](https://www.facebook.com/FriendlyPlan/) and tell your friends about. That's really big help already! 😍 
+If you like the idea of the project, you are welcome to give a star, follow on [fb](https://www.facebook.com/FriendlyPlan/) and tell your friends about. That's really big help already! 😍 
 
 ## First steps
 
 Do you like our project and want to contribute? Follow steps below.
 
 * Read information in project read.me, add yourself to slack and say hello to everyone. (Be prepared for warm welcome 😸)
-* Familiarize yourself we project design available on the wiki:
+* Familiarize yourself with project design available on the wiki:
      * [UI project](https://app.moqups.com/mikolevy2/tGR3mQdS/view/page/aa26d9cf5)
      * [Product requirements](https://github.com/autyzm-pg/friendly-plans/wiki/Product-requirements)
      * [DB diagram](https://github.com/autyzm-pg/friendly-plans/wiki/Database)
