@@ -1,5 +1,5 @@
 * [Introduction](https://github.com/autyzm-pg/friendly-plans/wiki/Introduction)
-* [Starter for newbies](https://github.com/autyzm-pg/friendly-plans/wiki/Started-for-newbies)
+* [Starter for newbies](https://github.com/autyzm-pg/friendly-plans/wiki/Starter-for-newbies)
 * [Getting started](https://github.com/autyzm-pg/friendly-plans/wiki/Getting-started)
 * [Repository usage tips](https://github.com/autyzm-pg/friendly-plans/wiki/Repository-usage-tips)
 * [Code style guidelines](https://github.com/autyzm-pg/friendly-plans/wiki/Code-style-guidelines)
