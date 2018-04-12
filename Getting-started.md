@@ -12,11 +12,9 @@ If you feel the lack of knowledge over technologies use in the project, please t
 ![step3](https://i.imgur.com/m8wMLMD.png)<p><p>
 4. Open existing project and point on folder Friendly-plans<br>
 ![step4](https://i.imgur.com/b5xKOpE.png)<p>
-5. Update if requires<br>
-![step5](https://i.imgur.com/SvUCHQj.png)<p>
-6. Add root if requires<br>
+5. Add root if requires<br>
 ![step6](https://i.imgur.com/GJtHwif.png)<p>
-7. Expand project structure and run application<br>
+6. Expand project structure and run application<br>
 ![step7](https://i.imgur.com/ICmizqG.png)<p>
 Done.
 <p>
