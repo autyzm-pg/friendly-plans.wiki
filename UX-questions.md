@@ -4,11 +4,11 @@
 
 As far as I know child can choose a break in any moment between executing tasks. It's available from the tasks list. The break is another task that is some kind of reward for the achieved goal but it is performed the same way as task -> with instruction. In the new version there will be a set of break tasks that are available to be chosen by the child if only he/she is starting a break. For each plan breaks are assigned. The number of break tasks can be bigger then number available to choose. The subset should be random - to avoid the same breaks showing up all the time. The size of the subset is defined by therapist based on the advanced level. Children have sometimes problem with deciding and they should have too much to choose.
 
-### Are the components in pause activity different than in a normal activity?
+### Are the components in pause activity different than in a normal activity? [#221](https://github.com/autyzm-pg/friendly-plans/issues/221)
 
 Pause tasks have same properties, like times, sound, picture etc. but they are marked as a break task and can be performed only in situation if the child choose break action. They can have steps also, but it's not required. There is set of break tasks per one plan that are randomly chosen for the child, when the pause is started. The newer version will provide function that depending on configuration the will be subset of tasks to choose.
 
-### Time duration configuration
+### Time duration configuration [#218](https://github.com/autyzm-pg/friendly-plans/issues/218)
 
 The duration is a time in which the task should be executed. It can be configured for each task or step. The therapists do not configure it for every child, it is based on the training level and purpose. The duration is started counting down when the child choose task and when the time is finished the alarm clock start ringing.
 
@@ -25,3 +25,7 @@ At the beginning there was an assumption that one child has one tablet. That he 
 In my opinion there should different profiles available on one tablet, when I think about the further design, but it should be also one default set (that was confirmed with IWRD), in the situation that only one child is using the tablet for his/her own to not require to choose who is the user every time the work with app is started. For the child user profile should be invisible ( to not disturb ), configured by therapist or parent in separated app.
 
 ### What is the difference between a plan, plan template and activity if each of them consists of actions? [#219](https://github.com/autyzm-pg/friendly-plans/issues/219)
+
+### What are the activities galleries? [#220](https://github.com/autyzm-pg/friendly-plans/issues/220)
+
+### Settings change preview for a child [#224](https://github.com/autyzm-pg/friendly-plans/issues/224)
