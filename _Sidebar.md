@@ -8,3 +8,4 @@
 * [Codacy dashboard](https://www.codacy.com/app/autyzmpgprojectOrganization/friendly-plans/dashboard)
 * [Product requirements](https://github.com/autyzm-pg/friendly-plans/wiki/Product-requirements)
 * [Database description](https://github.com/autyzm-pg/friendly-plans/wiki/Database)
+* [UX Q&A](https://github.com/autyzm-pg/friendly-plans/wiki/UX-questions)
