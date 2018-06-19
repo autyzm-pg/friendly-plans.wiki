@@ -4,7 +4,7 @@
 * [Repository usage tips](https://github.com/autyzm-pg/friendly-plans/wiki/Repository-usage-tips)
 * [Code style guidelines](https://github.com/autyzm-pg/friendly-plans/wiki/Code-style-guidelines)
 * [Install Google Style to your project](https://github.com/autyzm-pg/friendly-plans/wiki/How-to-install-the-Google-Style-Guide-settings-in-Android-Studio)
-* [UI mock](https://app.moqups.com/mikolevy2/tGR3mQdS/view/page/aa26d9cf5)
+* [UI mock](https://preview.uxpin.com/dc276af793ed5a347736f473bdabe8c5112f8983#/pages//simulate/sitemap?mode=i)
 * [Codacy dashboard](https://www.codacy.com/app/autyzmpgprojectOrganization/friendly-plans/dashboard)
 * [Product requirements](https://github.com/autyzm-pg/friendly-plans/wiki/Product-requirements)
 * [Database description](https://github.com/autyzm-pg/friendly-plans/wiki/Database)
